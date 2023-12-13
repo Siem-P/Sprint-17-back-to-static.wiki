@@ -1,4 +1,4 @@
-# Onderzoeksverslag: Deployment Methode Selectie
+## Deployment Methode Selectie
 
 ## Inleiding:
 Binnen ons team hebben we uitvoerig onderzoek gedaan naar de meest geschikte deployment methode voor onze opdracht/website. Het doel van dit onderzoek is om te bepalen welke aanpak het meest effectief is voor het updaten van onze website in real-time. We hebben hierbij de keuze overwogen tussen Client-Side Rendering (CSR), Server-Side Rendering (SSR), Static Site Generation (SSG), of een combinatie van deze methoden.
