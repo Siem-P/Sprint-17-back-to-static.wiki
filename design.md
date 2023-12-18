@@ -38,6 +38,13 @@ Here you can see the life prototype:<br>
 [Bekijk figma prototype](https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=43-49309&t=2KQBgKXR1G7E4uzn-0&scaling=min-zoom&page-id=43%3A49308&starting-point-node-id=43%3A49309)
 
 ## Design bespreken
-Ik (Sascha) heb met Ralph en Rosa de design besproken. Ik heb uitgelegd dat ik: "auto lay-out", "component" en "variabelen" heb gebruikt om een technisch beter en interactievere ontwerp te maken, hierover kreeg ik positieve feedback. Daarna heb ik met hun besproken hoe het ontwerp nog gaat veranderen en heb ik mee zitten denken hoe we iets het best kunnen aanpakken. Ik ben blijven doorvragen zodat ik een goed beeld heb van wat hun nog willen maken/hebben. 
+I (Sascha) discussed the design with Ralph and Rosa. I explained that I used: "auto layout", "component" and "variables" to create a technically better and interactive design, I received positive feedback. I then discussed with them how the design will change and helped think about how we can best solve something. I kept asking questions so that I had a good idea of what they still wanted to make/have.
 
-Ik heb goed geluisterd naar de punten die ze benoemde die nog moeten veranderen en gemaakt moeten worden, ik heb hierover feedback gegeven over hoe het misschien handig is om te veranderen/maken. Ik heb dingen die wij besproken hebben heb ik samengevat en deze als vraag terug gesteurd naar hun zodat ik het geverifieer om fouten te vermijden.
+I have a good overview of the main points that still need to be changed and made, I have partly given feedback on how it might be useful to change/make. I have summarized things we discussed and sent them back to them as a question so that I can verify it to avoid mistakes.
+
+## Grid + layout.svelte
+all pages have almost the same design and therefore always a two-column grid. I noticed this and shared it with the squad. All pages have 1 main and we put the grid in this main, now we can edit the grid per page to how we need it.
+
+Luuk had an addition to this. He has the idea that we let +layoute.svlete load a taplate from the library component. These libraries are created with the grid layout we need and we can then import them per page. Hieronder kan je zien welke Tamplates we zouden moeten maken:
+
+<img width="700" alt="image of all the grid templates we need to use" src="https://github.com/Siem-P/Sprint-17-back-to-static/assets/112861160/7503c6ce-64dd-45b1-838d-bdfca7dda0b3">
