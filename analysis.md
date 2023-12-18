@@ -1,6 +1,7 @@
 ## Briefing
+>work by Sascha
 
-Ik (Sascha) heb tijdens de briefing goed zitten luisteren wat de opdracht is. Ik heb notaties gemaakt van wat we moeten maken en wat we daar voor nodig hebben. Ik ben blijven doorvragen om zo veel mogelijk van de opdracht te weten. Tijdens en na afloop herhaalde ik besproken onderdelen om te verifiëren dat ik het inderdaad goed begrijp. Nu denk ik een goed beeld heb van wat de opdracht is en moet gaan worden.
+Ik heb tijdens de briefing goed zitten luisteren wat de opdracht is. Ik heb notaties gemaakt van wat we moeten maken en wat we daar voor nodig hebben. Ik ben blijven doorvragen om zo veel mogelijk van de opdracht te weten. Tijdens en na afloop herhaalde ik besproken onderdelen om te verifiëren dat ik het inderdaad goed begrijp. Nu denk ik een goed beeld heb van wat de opdracht is en moet gaan worden.
 
 <img width="800" alt="Onderzoek" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/5407ac7f-8216-430f-aa21-3d55ac424ece">
 <img width="800" alt="Onderzoek" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/d86a2743-876e-4aa2-93b6-d3f940f20945">
@@ -26,6 +27,8 @@ For UltiTV, we are going to merge two existing websites into one. This means tha
 
 
 ## Team Canvas
+>work by Siem, Rosa, Ralph, Sascha & Luuk  
+
 
 <img width="800" alt="Schermafbeelding 2023-09-28 om 13 26 51" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/64197688/63784b4a-fbb3-424c-b7f1-6a211154c68e">
 
