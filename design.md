@@ -58,4 +58,4 @@ Luuk had an addition to this. He has the idea that we let +layoute.svlete load a
 
 <img width="100%" alt="image of all the grid templates we need to use" src="https://github.com/Siem-P/Sprint-17-back-to-static/assets/112861160/7503c6ce-64dd-45b1-838d-bdfca7dda0b3">
 
-Sommige van deze layouts zijn single use zo we moeten even kijken hoe belangrijk het is dat ze een component worden. Bijvoorbeeld zoald de landingspagina.
+Some of these layouts are single use so we have to look at how important it is that they become a component. For example, like the landing page.
