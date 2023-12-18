@@ -27,5 +27,6 @@
 [👤 Siem](https://github.com/Siem-P)  
 
 ## ✨ Extra's
-[Deployment Strategie](./Deployment-Strategie)
+[Deployment Strategie](./Deployment-Strategie)  
+[Stand Ups](./Stand%E2%80%90Ups)  
 [🗒️ Notes](./notes)  
