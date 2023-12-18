@@ -27,5 +27,5 @@
 [👤 Siem](https://github.com/Siem-P)  
 
 ## ✨ Extra's
-
+[Deployment Strategie](./Deployment-Strategie)
 [🗒️ Notes](./notes)  
