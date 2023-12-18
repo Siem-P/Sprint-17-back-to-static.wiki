@@ -47,4 +47,4 @@ all pages have almost the same design and therefore always a two-column grid. I 
 
 Luuk had an addition to this. He has the idea that we let +layoute.svlete load a taplate from the library component. These libraries are created with the grid layout we need and we can then import them per page. Hieronder kan je zien welke Tamplates we zouden moeten maken:
 
-<img width="700" alt="image of all the grid templates we need to use" src="https://github.com/Siem-P/Sprint-17-back-to-static/assets/112861160/7503c6ce-64dd-45b1-838d-bdfca7dda0b3">
+<img width="100%" alt="image of all the grid templates we need to use" src="https://github.com/Siem-P/Sprint-17-back-to-static/assets/112861160/7503c6ce-64dd-45b1-838d-bdfca7dda0b3">
