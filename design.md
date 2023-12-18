@@ -29,8 +29,8 @@ I went over the design and made the design interactive. This was done so that we
 
 ### all variable's
 >work by Sascha
-<img width="700" alt="all variable's" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/c3e3ce0b-e844-412c-9f26-2e0c36d19ecf">
 
+<img width="700" alt="all variable's" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/c3e3ce0b-e844-412c-9f26-2e0c36d19ecf">
 
 Because I wanted to apply this new technology, I thought it would be useful to put the existing design in a car layout so that it all has the same spacing and width. By doing this, I came across things on some pages that were different from other pages and I was able to adjust them properly.
 
@@ -44,12 +44,14 @@ Here you can see the life prototype:<br>
 
 ## Design bespreken
 >work by Sascha 
+
 I discussed the design with Ralph and Rosa. I explained that I used: "auto layout", "component" and "variables" to create a technically better and interactive design, I received positive feedback. I then discussed with them how the design will change and helped think about how we can best solve something. I kept asking questions so that I had a good idea of what they still wanted to make/have.
 
 I have a good overview of the main points that still need to be changed and made, I have partly given feedback on how it might be useful to change/make. I have summarized things we discussed and sent them back to them as a question so that I can verify it to avoid mistakes.
 
 ## Grid + layout.svelte
 >work by Sascha & Luuk
+
 all pages have almost the same design and therefore always a two-column grid. I noticed this and shared it with the squad. All pages have 1 main and we put the grid in this main, now we can edit the grid per page to how we need it.
 
 Luuk had an addition to this. He has the idea that we let +layoute.svlete load a taplate from the library component. These libraries are created with the grid layout we need and we can then import them per page. Hieronder kan je zien welke Tamplates we zouden moeten maken:
