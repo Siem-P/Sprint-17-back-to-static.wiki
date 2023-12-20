@@ -34,3 +34,4 @@ Should-haves:
 Could-haves:
 * Chrome-extension die data kan laten zien.
 * Meerdere landingspagina's op basis van eindgebruikers.
+* 
