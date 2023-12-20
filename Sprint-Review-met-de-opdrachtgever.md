@@ -35,3 +35,7 @@ Could-haves:
 * Chrome-extension die data kan laten zien.
 * Meerdere landingspagina's op basis van eindgebruikers.
 * 
+
+BELANGRIJK:
+
+Misschien dingen coden die Tom niet zelf kan.
